@@ -43,4 +43,4 @@ Student_Management_System/
 - README.md
 
 ## Author
-Python Developer
+Aditya Nagre
